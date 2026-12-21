@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VSB Engineering College | AI Enquiry Portal</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="home-page">
+<div class="dashboard">
+
+  <!-- LEFT SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">🎓</div>
+      <div>
+        <h2>VSB COLLEGE</h2>
+        <p>AI ENQUIRY PORTAL</p>
+      </div>
+    </div>
+
+    <div class="side-label">MAIN MENU</div>
+
+    <nav class="side-nav">
+      <a class="active" href="#home"><span>⌂</span> Dashboard</a>
+      <a href="#chat-area"><span>✦</span> Ask Assistant</a>
+      <a href="#courses"><span>▤</span> Courses</a>
+      <a href="#admissions"><span>▧</span> Admissions</a>
+      <a href="#fees"><span>₹</span> Fees & Scholarships</a>
+      <a href="#hostel"><span>⌂</span> Hostel Facilities</a>
+      <a href="#placements"><span>▥</span> Placements</a>
+      <a href="#college-info"><span>⌖</span> Contact & Location</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="help-card">
+        <div class="help-icon">✦</div>
+        <h3>Need assistance?</h3>
+        <p>Our AI assistant is ready to answer your college enquiries.</p>
+        <a href="#chat-area">Start chatting →</a>
+      </div>
+
+      <a class="admin-link" href="/admin">⚙ Admin Login</a>
+      <p class="sidebar-footer">© VSB Engineering College</p>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content" id="home">
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <div>
+        <p class="top-eyebrow">WELCOME TO YOUR COLLEGE PORTAL</p>
+        <h1>VSB Engineering College</h1>
+        <p class="top-subtitle">Your gateway to academic information and student support.</p>
+      </div>
+
+      <div class="status-pill">
+        <span></span> AI Assistant Online
+      </div>
+    </header>
+
+    <!-- HERO BANNER -->
+    <section class="welcome-banner">
+      <div class="welcome-content">
+        <span class="welcome-tag">✦ YOUR SMART COLLEGE GUIDE</span>
+        <h2>Discover Your Future.<br>Explore Your Opportunities.</h2>
+        <p>
+          Get instant information about courses, admissions, fees,
+          scholarships and campus facilities with our AI-powered assistant.
+        </p>
+        <a href="#chat-area" class="primary-link">
+          Ask Your Question <span>→</span>
+        </a>
+      </div>
+
+      <div class="welcome-visual campus-photo">
+        <img
+          src="{{ url_for('static', filename='college-campus.webp') }}"
+          alt="VSB Engineering College Campus"
+        >
+        <div class="campus-overlay">
+          <strong>VSB Engineering College</strong>
+          <span>Learn · Explore · Achieve</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- OVERVIEW STRIP -->
+    <section class="overview-strip">
+      <div class="overview-item">
+        <span class="overview-symbol">🎓</span>
+        <div>
+          <strong>Academic Programmes</strong>
+          <small>UG & PG Information</small>
+        </div>
+      </div>
+      <div class="overview-item">
+        <span class="overview-symbol">🏫</span>
+        <div>
+          <strong>Campus Facilities</strong>
+          <small>Student Support</small>
+        </div>
+      </div>
+      <div class="overview-item">
+        <span class="overview-symbol">💼</span>
+        <div>
+          <strong>Career Guidance</strong>
+          <small>Placement Support</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENQUIRY FEATURES -->
+    <section class="quick-section" id="quick-enquiries">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">EXPLORE OUR SERVICES</p>
+          <h2>How Can We Help You?</h2>
+          <p class="section-description">
+            Select a category to get instant answers from the VSB AI Assistant.
+          </p>
+        </div>
+        <span class="section-note">6 enquiry categories</span>
+      </div>
+
+      <div class="quick-grid">
+
+        <button class="quick-card" id="courses" type="button"
+          data-question="What courses are offered?">
+          <span class="quick-icon blue">🎓</span>
+          <strong>Courses Offered</strong>
+          <small>Explore undergraduate and postgraduate programmes.</small>
+          <span class="card-action">Explore courses <b>→</b></span>
+        </button>
+
+        <button class="quick-card" id="admissions" type="button"
+          data-question="What is the admission process?">
+          <span class="quick-icon teal">📝</span>
+          <strong>Admissions</strong>
+          <small>Know about eligibility and admission procedures.</small>
+          <span class="card-action">Admission details <b>→</b></span>
+        </button>
+
+        <button class="quick-card" id="fees" type="button"
+          data-question="What is the fee structure?">
+          <span class="quick-icon purple">₹</span>
+          <strong>Fees & Scholarships</strong>
+          <small>Find fee details and scholarship information.</small>
+          <span class="card-action">View information <b>→</b></span>
+        </button>
+
+        <button class="quick-card" id="hostel" type="button"
+          data-question="Is hostel facility available?">
+          <span class="quick-icon orange">🏠</span>
+          <strong>Hostel Facilities</strong>
+          <small>Discover accommodation and campus facilities.</small>
+          <span class="card-action">Explore facilities <b>→</b></span>
+        </button>
+
+        <button class="quick-card" id="placements" type="button"
+          data-question="What placement support is provided?">
+          <span class="quick-icon green">💼</span>
+          <strong>Placements</strong>
+          <small>Learn about training and career opportunities.</small>
+          <span class="card-action">Career support <b>→</b></span>
+        </button>
+
+        <button class="quick-card" id="contact" type="button"
+          data-question="Where is the college located?">
+          <span class="quick-icon pink">📍</span>
+          <strong>Contact & Location</strong>
+          <small>Get the college address and contact information.</small>
+          <span class="card-action">Get directions <b>→</b></span>
+        </button>
+
+      </div>
+    </section>
+
+    <!-- CAMPUS HIGHLIGHTS -->
+    <section class="highlights-section">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">LIFE AT VSB</p>
+          <h2>Learn. Grow. Achieve.</h2>
+          <p class="section-description">
+            Explore the key areas of your college experience.
+          </p>
+        </div>
+      </div>
+
+      <div class="highlights-grid">
+        <article class="highlight-card">
+          <div class="highlight-top">
+            <span class="highlight-icon">📚</span>
+            <span class="highlight-number">01</span>
+          </div>
+          <h3>Academic Excellence</h3>
+          <p>Explore engineering programmes and build a strong foundation for your future.</p>
+          <span class="highlight-tag">LEARN & EXCEL</span>
+        </article>
+
+        <article class="highlight-card">
+          <div class="highlight-top">
+            <span class="highlight-icon">🏢</span>
+            <span class="highlight-number">02</span>
+          </div>
+          <h3>Campus Experience</h3>
+          <p>Discover student facilities, hostel accommodation and campus support.</p>
+          <span class="highlight-tag">EXPLORE CAMPUS</span>
+        </article>
+
+        <article class="highlight-card">
+          <div class="highlight-top">
+            <span class="highlight-icon">🚀</span>
+            <span class="highlight-number">03</span>
+          </div>
+          <h3>Career Development</h3>
+          <p>Get information about placement guidance, training and career preparation.</p>
+          <span class="highlight-tag">BUILD YOUR FUTURE</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- SUPPORT BANNER -->
+    <section class="announcement-panel">
+      <div class="announcement-icon">✦</div>
+      <div class="announcement-content">
+        <p class="section-kicker">SMART STUDENT SUPPORT</p>
+        <h3>Have a question about VSB?</h3>
+        <p>Talk to our AI assistant and get answers to your college enquiries.</p>
+      </div>
+      <a href="#chat-area" class="announcement-link">Ask Now <span>→</span></a>
+    </section>
+
+    <!-- CHATBOT -->
+    <section class="chat-section" id="chat-area">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">AI POWERED SUPPORT</p>
+          <h2>Chat with VSB Assistant</h2>
+          <p class="section-description">Your virtual guide for college-related questions.</p>
+        </div>
+        <span class="chat-online"><span></span> Ready to help</span>
+      </div>
+
+      <div class="chat-card">
+        <div class="chat-header">
+          <div class="bot-avatar">✦</div>
+          <div class="bot-details">
+            <strong>VSB AI Assistant</strong>
+            <p><span class="online-dot"></span> Always ready to help</p>
+          </div>
+          <button type="button" id="clear-chat" class="clear-chat">
+            ↻ Clear Chat
+          </button>
+        </div>
+
+        <div id="messages" class="messages">
+          <div class="bubble bot">
+            Hello! 👋 Welcome to VSB Engineering College.
+            How can I help you with your college enquiries today?
+          </div>
+        </div>
+
+        <form id="chat-form">
+          <input
+            id="message"
+            autocomplete="off"
+            placeholder="Type your question here..."
+            required
+          >
+          <button type="submit">Send <span>➤</span></button>
+        </form>
+
+        <div class="suggestions">
+          <span class="suggestion-label">QUICK ASK:</span>
+          <button type="button">Courses</button>
+          <button type="button">Admission</button>
+          <button type="button">Fees</button>
+          <button type="button">Hostel</button>
+          <button type="button">Placements</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer" id="college-info">
+      <div>
+        <strong>VSB Engineering College</strong>
+        <span>AI-Based College Enquiry Chatbot</span>
+      </div>
+      <a href="/admin">⚙ Admin Login</a>
+    </footer>
+
+  </main>
+</div>
+
+<script src="{{ url_for('static', filename='chat.js') }}"></script>
+
+<script>
+  // Feature cards send questions to the chatbot.
+  document.querySelectorAll(".quick-card").forEach(card => {
+    card.addEventListener("click", () => {
+      const input = document.getElementById("message");
+      const form = document.getElementById("chat-form");
+
+      input.value = card.dataset.question;
+      form.requestSubmit();
+
+      document.getElementById("chat-area").scrollIntoView({
+        behavior: "smooth"
+      });
+    });
+  });
+
+  // Clear the current chat messages.
+  document.getElementById("clear-chat").addEventListener("click", () => {
+    const messages = document.getElementById("messages");
+    messages.innerHTML = "";
+
+    const welcome = document.createElement("div");
+    welcome.className = "bubble bot";
+    welcome.textContent =
+      "Hello! 👋 Welcome to VSB Engineering College. How can I help you with your college enquiries today?";
+
+    messages.appendChild(welcome);
+    document.getElementById("message").value = "";
+  });
+</script>
+
+</body>
+</html>
