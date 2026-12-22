@@ -3,6 +3,7 @@ AI-Based College Enquiry Chatbot:
 Live Demo:
 
 Live Website: https://college-enquiry-chatbot-5brf.onrender.com
+"Successfully Developed and Deployed"
 
 Project Overview:
 The AI-Based College Enquiry Chatbot is a web-based application designed to provide instant responses to common college-related enquiries. It helps students, parents, and visitors access information about admissions, courses, fees, scholarships, hostel facilities, and placements.
@@ -86,5 +87,4 @@ Future Enhancements:
 - Expand the college information database.
 
 Project Status:
-Successfully Developed and Deployed
 The chatbot is live and accessible through the provided website link. Both the user chat interface and admin functionalities have been tested successfully.
